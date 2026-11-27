@@ -1,0 +1,43 @@
+
+
+#BetterMe{
+    margin: 0;
+    color: rgba(83, 29, 29, 0.749);
+    margin-top: 20px;
+    margin-left: 20px;
+}  
+#SignIn{
+    position: absolute;
+    text-decoration: none;
+    color: white;
+    padding: 10px 25px;
+    background-color: rgba(203, 127, 218, 0.5);
+    margin-left: 20px;
+    border-radius: 25px;
+    top: 20px;
+    right: 40px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 16px
+    ;
+}
+
+#container{
+    display: flex;
+
+}
+
+hr{
+    border: none;
+    height: 2px;
+    margin-top: 20px;
+    background-color: rgba(203, 127, 218, 0.068);
+}
+
+#HeadLine{
+    font-size: 100px;
+    color:rgba(203, 127, 218, 0.5) ;
+    display: flex;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+}
