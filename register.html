@@ -1,45 +1,63 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Register</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-   <div id="register-box">
-    <h3>Get started with your account</h3>
 
-    <form >
-            <label for="Full Name"></label>
-            <input type="text" placeholder="First name" required>
-            <input type="text" placeholder="Last name" required>
+    <nav>
+        <h2 id="BetterMe">BetterMe Habit Tracker</h2>
 
-            <input type="email" placeholder="Email or phone number" required>
-            <input type="password" id="password" placeholder="New password" required>
-            <button type="button" onclick="showHidePassword()"> Show/Hide Password</button>
+        <div id="linqet">
+            <a id="home" href="home.html">Home</a>
+            <a id="myHabits" href="myHabits.html">My Habits</a>
+            <a id="statistics" href="statistics.html">Statistics</a>
+            <a id="about" href="about.html">About</a>
+            <a id="login" href="SignIn.html">Sign In</a>
+            <a id="register" href="register.html">Register</a>
+        </div>
+    </nav>
 
-            <label for="">Birthday</label>
-            <input type="date" required>
+    <main>
+        <div id="register-box">
+            <h3>Get started with your account</h3>
 
-            <label for="">Gender</label>
-            <select required>
-                <option value="">Select gender</option>
-                <option value="">Female</option>
-                <option value="">Male</option>
-                <option value="">Other</option>
-            </select>
+            <form>
+                <label for="firstName"></label>
+                <input type="text" id="firstName" placeholder="First name" required>
 
+                <input type="text" placeholder="Last name" required>
 
-            <button type="submit"  onclick="window.location.href='home.html'">Sign Up</button>
+                <input type="email" placeholder="Email or phone number" required>
 
+                <input type="password" id="password" placeholder="New password" required>
 
-    </form>
+                <button type="button" onclick="showHidePassword()">Show/Hide Password</button>
 
-        <a href="home.html">Already have an account?</a>
-   </div>
+                <label>Birthday</label>
+                <input type="date" required>
 
-   <script src="script.js"></script>
+                <label>Gender</label>
+                <select required>
+                    <option value="">Select gender</option>
+                    <option value="Female">Female</option>
+                    <option value="Male">Male</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <button type="submit" onclick="window.location.href='home.html'">Sign Up</button>
+            </form>
+
+            <a href="SignIn.html">Already have an account?</a>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+
 </body>
 </html>

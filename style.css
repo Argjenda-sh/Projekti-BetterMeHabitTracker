@@ -1,4 +1,5 @@
-nav{
+
+nav {
     position: fixed;
     top: 0;
     left: 0;
@@ -11,16 +12,15 @@ nav{
     background-color: rgba(203, 127, 218, 0.5);
 }
 
-#BetterMe{
+#BetterMe {
     margin: 0;
     color: white;
-    
 }
-#linqet{
+
+#linqet {
     display: flex;
     align-items: center;
     gap: 25px;
-
 }
 
 nav a {
@@ -32,48 +32,43 @@ nav a {
     background-color: transparent;
 }
 
-
-#home{
-    text-decoration: none;
-    
-    font-size: 18px;
-    color: white;
-    
-}
-
-#myHabits{
-     text-decoration: none;
-    
-    font-size: 18px;
-    color: white;
-}
-
-#statistics{
-    text-decoration: none;
-   
-    font-size: 18px;
-    color: white;
-}
-
-#about{
-    text-decoration: none;
-    
-    font-size: 18px;
-    color: white;
-}
-
-#login{
+#home {
     text-decoration: none;
     font-size: 18px;
     color: white;
 }
 
-#register{
+#myHabits {
     text-decoration: none;
     font-size: 18px;
     color: white;
 }
-body{
+
+#statistics {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+
+#about {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+
+#login {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+
+#register {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+}
+
+body {
     margin: 0;
     padding: 0;
 }
@@ -83,8 +78,6 @@ body{
     width: 50%;
     object-fit: cover;
 }
-
-
 
 #login-box {
     width: 380px;
@@ -116,7 +109,7 @@ body{
 #login-box button {
     width: 100%;
     padding: 13px;
-    background-color:rgba(203, 127, 218, 0.5);
+    background-color: rgba(203, 127, 218, 0.5);
     color: white;
     border: none;
     border-radius: 6px;
@@ -124,6 +117,7 @@ body{
     font-weight: bold;
     cursor: pointer;
 }
+
 #login-box a {
     display: block;
     margin: 15px;
@@ -144,7 +138,6 @@ body{
     padding: 13px 20px;
 }
 
-
 #register-box {
     width: 380px;
     padding: 25px;
@@ -155,7 +148,7 @@ body{
     text-align: center;
 }
 
-#register-box h1{
+#register-box h1 {
     margin-bottom: 5px;
 }
 
@@ -173,7 +166,6 @@ body{
     border-radius: 6px;
     font-size: 15px;
 }
-
 
 #register-box label {
     display: block;
@@ -200,7 +192,6 @@ body{
     text-decoration: none;
     color: gray;
 }
-
 
 #habits-section {
     text-align: center;
