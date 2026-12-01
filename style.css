@@ -1,5 +1,8 @@
 nav{
     position: fixed;
+    top: 0;
+    left: 0;
+    width: 100% ;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -7,6 +10,7 @@ nav{
     padding: 10px 40px;
     background-color: rgba(203, 127, 218, 0.5);
 }
+
 
 #BetterMe{
     margin: 0;
