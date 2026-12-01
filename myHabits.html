@@ -7,18 +7,59 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav>
+    <head>
+        
+        <nav>
             <h2 id="BetterMe">BetterMe Habit Tracker</h2>
 
-            <div id="linkat">
-            <a id="home" href="home.html">Home</a>
+            
+            <a href="BetterMeHabitTracker.html">Hello  </a>
+            <div id="linqet">
+            <a id="home" href="home.html" >Home</a>
              <a id="myHabits" href="myHabits.html">My Habits</a>
              <a id="statistics" href="statistics.html">Statistics</a>
             <a id="about" href="about.html">About</a>
-            <a id="login" href="login.html">Login</a>
+            <a id="login" href="SignIn.html" >Sign In</a>
             <a id="register" href="register.html">Register</a>
 
             </div>
+            
+        </nav>
+
+
+
+    </head>
+
     
+    
+<main>
+    <section id="habits-section">
+        <h1>My Habits</h1>
+        <p>Build better habits, one day at a time.</p>
+
+        <button id="addHabitButton" type="button">+ Add Habit</button>
+
+        <div id="habitForm" hidden>
+    <select id="habitOptions">
+        <option value="">Choose a habit</option>
+        <option>Drink water</option>
+        <option>Read a book</option>
+        <option>Exercise</option>
+        <option>Wake up early</option>
+        <option>Sleep 8 hours</option>
+        <option>Study</option>
+        <option>Meditate</option>
+    </select>
+
+    <button id="saveHabitButton" type="button">Add</button>
+</div>
+
+        <ul id="habitList"></ul>
+    </section>
+</main>
+
+<script src="myHabits.js"></script>
 </body>
+
+
 </html>

@@ -6,7 +6,40 @@
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+   <div id="register-box">
+    <h3>Get started with your account</h3>
+
+    <form >
+            <label for="Full Name"></label>
+            <input type="text" placeholder="First name" required>
+            <input type="text" placeholder="Last name" required>
+
+            <input type="email" placeholder="Email or phone number" required>
+            <input type="password" id="password" placeholder="New password" required>
+            <button type="button" onclick="showHidePassword()"> Show/Hide Password</button>
+
+            <label for="">Birthday</label>
+            <input type="date" required>
+
+            <label for="">Gender</label>
+            <select required>
+                <option value="">Select gender</option>
+                <option value="">Female</option>
+                <option value="">Male</option>
+                <option value="">Other</option>
+            </select>
+
+
+            <button type="submit"  onclick="window.location.href='home.html'">Sign Up</button>
+
+
+    </form>
+
+        <a href="home.html">Already have an account?</a>
+   </div>
+
+   <script src="script.js"></script>
 </body>
 </html>
