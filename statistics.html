@@ -2,10 +2,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Statistics</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="statistics.css">
+    <script src="statistics.js" defer></script>
 </head>
 <body>
 
@@ -23,6 +25,72 @@
             <a id="register" href="register.html">Register</a>
         </div>
     </nav>
+    <main class="stats">
+
+    <div class="stats-header">
+        <h1>📊 Statistics</h1>
+        <select id="period">
+            <option value="month">This Month</option>
+            <option value="week">This Week</option>
+        </select>
+    </div>
+
+    <div class="row3">
+        <div class="card small">
+            <div class="icon">✅</div>
+            <strong id="completed">0</strong>
+            <span>Completed Habits</span>
+        </div>
+        <div class="card small">
+            <div class="icon">⭐</div>
+            <strong id="rate">0%</strong>
+            <span>Success Rate</span>
+        </div>
+        <div class="card small">
+            <div class="icon">🔥</div>
+            <strong id="streak">0</strong>
+            <span>Current Streak</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>📈 Habit Progress</h3>
+        <div class="chart">
+            <div class="y-axis">
+                <span>100%</span>
+                <span>75%</span>
+                <span>50%</span>
+                <span>25%</span>
+                <span>0%</span>
+            </div>
+            <div class="plot" id="plot"></div>
+        </div>
+        <div class="x-axis" id="xaxis"></div>
+    </div>
+
+    <div class="row2">
+        <div class="card">
+            <h3>🏆 Best Streak</h3>
+            <strong class="big" id="best">0 days</strong>
+            <span>Keep going! ♡</span>
+        </div>
+        <div class="card">
+            <h3>🗓️ Total Habits</h3>
+            <strong class="big" id="total">0</strong>
+            <span>Active Habits</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>⭐ Your Progress</h3>
+        <div class="progress-row">
+            <div class="donut" id="donut"><b id="donutText">0%</b></div>
+            <p class="great">You're doing great!<br>♡</p>
+        </div>
+    </div>
+
+</main>
+
 
 </body>
 </html>

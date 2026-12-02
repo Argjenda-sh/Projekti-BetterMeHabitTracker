@@ -1,0 +1,189 @@
+body {
+    background-color: #fbe4ec;
+    font-family: Arial, sans-serif;
+    color: #6b1f3a;
+}
+
+.stats {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 100px 16px 40px;
+}
+
+.stats-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.stats-header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+#period {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 25px;
+    background-color: #f7cddd;
+    color: #6b1f3a;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.card {
+    background-color: #fdeef3;
+    border-radius: 24px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(239, 157, 187, 0.25);
+}
+.card h3 {
+    margin: 0 0 14px;
+    font-size: 20px;
+}
+.card span {
+    color: #c0577e;
+}
+
+.row3 {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+.card.small {
+    flex: 1;
+    margin-bottom: 0;
+    text-align: center;
+    padding: 18px 8px;
+}
+.card.small .icon {
+    font-size: 34px;
+}
+.card.small strong {
+    display: block;
+    font-size: 32px;
+    margin: 6px 0;
+}
+.card.small span {
+    font-size: 15px;
+}
+
+.chart {
+    display: flex;
+    height: 220px;
+}
+.y-axis {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-right: 8px;
+    font-size: 13px;
+    color: #c0577e;
+}
+.plot {
+    flex: 1;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-around;
+    border-left: 2px solid #f2c2d4;
+    border-bottom: 2px solid #f2c2d4;
+    background-image: repeating-linear-gradient(
+        to bottom,
+        #f6d5e1 0, #f6d5e1 1px,
+        transparent 1px, transparent 25%
+    );
+}
+.bar {
+    width: 11%;
+    background-color: #f0a9c3;
+    border-radius: 10px 10px 0 0;
+    transition: height 0.5s;
+}
+.x-axis {
+    display: flex;
+    justify-content: space-around;
+    margin-left: 42px;
+    margin-top: 8px;
+    font-size: 14px;
+    color: #c0577e;
+}
+
+.row2 {
+    display: flex;
+    gap: 12px;
+}
+.row2 .card {
+    flex: 1;
+}
+.big {
+    display: block;
+    font-size: 34px;
+    margin-bottom: 6px;
+}
+
+.progress-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.donut {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: conic-gradient(#e58bb0 var(--p, 0%), #f7d3e0 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    position: relative;
+}
+.donut::before {
+    content: "";
+    position: absolute;
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    background-color: #fdeef3;
+}
+.donut b {
+    position: relative;
+    font-size: 30px;
+}
+.great {
+    flex: 1;
+    text-align: center;
+    font-size: 22px;
+    color: #c0577e;
+    border-left: 2px solid #f2c2d4;
+    padding-left: 16px;
+    margin: 0;
+}
+#habitList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.doneBtn {
+    padding: 8px 14px;
+    border: 2px solid rgba(203, 127, 218, 0.7);
+    background-color: white;
+    color: rgba(150, 70, 170, 1);
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.doneBtn.isDone {
+    background-color: rgba(203, 127, 218, 0.7);
+    color: white;
+}
+
+.delBtn {
+    margin-left: 6px;
+    border: none;
+    background: none;
+    font-size: 22px;
+    color: gray;
+    cursor: pointer;
+}
