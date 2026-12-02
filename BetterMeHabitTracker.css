@@ -6,7 +6,7 @@
     margin-top: 20px;
     margin-left: 20px;
 }  
-#SignIn{
+#Login{
     position: absolute;
     text-decoration: none;
     color: white;
@@ -15,11 +15,29 @@
     margin-left: 20px;
     border-radius: 25px;
     top: 20px;
+    right: 220px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 16px
+    ;
+}
+
+#register{
+     position: absolute;
+    text-decoration: none;
+    color: white;
+    padding: 10px 25px;
+    background-color: rgba(203, 127, 218, 0.5);
+    margin-left: 50px;
+    border-radius: 25px;
+    top: 20px;
     right: 40px;
     font-family: 'Poppins', sans-serif;
     font-weight: 600;
     font-size: 16px
     ;
+
+    
 }
 
 #container{
@@ -35,9 +53,50 @@ hr{
 }
 
 #HeadLine{
-    font-size: 130px;
+    font-size: 100px;
     color:rgba(203, 127, 218, 0.5) ;
     display: flex;
-    justify-content: center;
+    justify-content: left;
+    margin-left: 50px;
     font-family: 'Poppins', sans-serif;
+    margin-bottom: 17px;
+}
+
+
+#quote{
+    margin-left: 53px;
+    margin-top: 0;
+    font-size: 20px;
+    color: rgba(83, 29, 29, 0.749);
+    margin-bottom: 50px;
+}
+
+#Login2{
+    
+    text-decoration: none;
+    color: white;
+    padding: 10px 25px;
+    background-color: rgba(203, 127, 218, 0.5);
+    margin-left: 170px;
+    border-radius: 25px;
+    top: 20px;
+    right: 40px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+
+}
+
+#register2{
+    text-decoration: none;
+    color: white;
+    padding: 10px 25px;
+    background-color: rgba(203, 127, 218, 0.5);
+    margin-left: 50px;
+    border-radius: 25px;
+    top: 20px;
+    right: 40px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
 }
