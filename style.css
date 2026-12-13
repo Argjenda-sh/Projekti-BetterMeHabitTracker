@@ -13,9 +13,16 @@ nav {
 }
 
 #BetterMe {
-    margin: 0;
-    color: white;
+    text-decoration: none;
+    color: #754d65;
+    font-size: 23px;
+    font-weight: 700;
 }
+
+#BetterMe span {
+    color: #c77bd6;
+}
+
 
 #linqet {
     display: flex;

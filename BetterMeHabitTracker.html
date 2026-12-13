@@ -4,29 +4,182 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>BetterMe Habit Tracker</title>
+
     <link rel="stylesheet" href="BetterMeHabitTracker.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <nav>
+    <nav id="navbar">
         <div id="container">
-            <h2 id="BetterMe">BetterMe Habit Tracker</h2>
-            <a id="Login" href="Login.html">Login</a>
-            <a id="register" href="register.html">Register</a>
+
+            <h2 id="BetterMe">BetterMe <span>Habit Tracker</span></h2>
+
+            <div id="navButtons">
+                <a id="Login" href="Login.html">Login</a>
+                <a id="register" href="register.html">Register</a>
+            </div>
+
         </div>
-
-        <hr>
-        <hr>
-
-        <h1 id="HeadLine">Built habits you <br>can actually see.</h1>
-
-        <h5 id="quote">Start small, stay consistent, and celebrate every little achievement.</h5>
-
-        <a id="Login2" href="Login.html">Login</a>
-        <a id="register2" href="register.html">Register</a>
     </nav>
-    <h2>hellooo</h2>
+
+
+    <main>
+
+        <section id="hero">
+
+            <div id="heroText">
+
+                <p id="welcome">WELCOME TO BETTERME</p>
+
+                <h1 id="HeadLine">
+                    Built habits you
+                    <span>can actually see.</span>
+                </h1>
+
+                <p id="quote">
+                    Start small, stay consistent, and celebrate every little achievement.
+                    Your journey to a better you starts here.
+                </p>
+
+                <div id="mainButtons">
+                    <a id="Login2" href="Login.html">Get Started</a>
+                    <a id="register2" href="register.html">Create Account</a>
+                </div>
+
+                <p id="smallText">Small steps. Big changes. Better you.</p>
+
+            </div>
+
+
+            <div id="dashboard">
+
+                <div id="dashboardHeader">
+                    <div>
+                        <p class="dashboardLabel">YOUR DAILY OVERVIEW</p>
+                        <h2>My Progress</h2>
+                    </div>
+
+                    <span id="day">Today</span>
+                </div>
+
+                <div id="progressBox">
+                    <div class="progressInfo">
+                        <span>Daily completion</span>
+                        <strong>75%</strong>
+                    </div>
+
+                    <div class="progressBar">
+                        <div id="progressFill"></div>
+                    </div>
+
+                    <p>You're doing great! Keep going.</p>
+                </div>
+
+
+                <h3 class="habitTitle">Today's Habits</h3>
+
+                <div class="habitItem">
+                    <div class="habitIcon">📚</div>
+                    <div class="habitDetails">
+                        <strong>Study</strong>
+                        <span>1 hour</span>
+                    </div>
+                    <span class="completed">✓</span>
+                </div>
+
+                <div class="habitItem">
+                    <div class="habitIcon">💧</div>
+                    <div class="habitDetails">
+                        <strong>Drink Water</strong>
+                        <span>6 / 8 glasses</span>
+                    </div>
+                    <span class="completed">✓</span>
+                </div>
+
+                <div class="habitItem">
+                    <div class="habitIcon">🏃‍♀️</div>
+                    <div class="habitDetails">
+                        <strong>Exercise</strong>
+                        <span>30 minutes</span>
+                    </div>
+                    <span class="pending">○</span>
+                </div>
+
+                <div class="habitItem">
+                    <div class="habitIcon">📖</div>
+                    <div class="habitDetails">
+                        <strong>Reading</strong>
+                        <span>20 minutes</span>
+                    </div>
+                    <span class="completed">✓</span>
+                </div>
+
+                <p id="dashboardFooter">✨ Every small step counts!</p>
+
+            </div>
+
+        </section>
+
+
+        <section id="features">
+
+            <div class="sectionHeading">
+                <p class="welcomeSmall">MAKE EVERY DAY COUNT</p>
+                <h2>Everything you need to build better habits.</h2>
+                <p>Simple tools to help you stay organized, motivated and consistent.</p>
+            </div>
+
+
+            <div id="featureCards">
+
+                <div class="featureCard">
+                    <div class="featureIcon">🎯</div>
+                    <h3>Track Your Habits</h3>
+                    <p>Create your daily habits and keep track of everything you want to achieve.</p>
+                </div>
+
+                <div class="featureCard">
+                    <div class="featureIcon">📊</div>
+                    <h3>See Your Progress</h3>
+                    <p>Follow your progress and see how small actions turn into big achievements.</p>
+                </div>
+
+                <div class="featureCard">
+                    <div class="featureIcon">🌱</div>
+                    <h3>Stay Consistent</h3>
+                    <p>Build a routine, celebrate your achievements and keep moving forward.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section id="motivation">
+
+            <h2>Become a little better every day.</h2>
+
+            <p>
+                You don't have to be perfect. You just have to keep showing up.
+            </p>
+
+            <a href="register.html">Start Your Journey →</a>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <h3>BetterMe Habit Tracker</h3>
+        <p>Built habits you can actually see.</p>
+        <p id="copyright">© 2026 BetterMe. All rights reserved.</p>
+    </footer>
 
 </body>
 </html>

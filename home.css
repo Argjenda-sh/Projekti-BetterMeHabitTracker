@@ -1,0 +1,238 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fffaff;
+    color: #70485f;
+    padding-top: 60px;
+}
+
+/* MENYJA */
+
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+    background-color: rgba(203, 127, 218, 0.5);
+    font-family: "Times New Roman", serif;
+    z-index: 100;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 18px;
+    color: white;
+    padding: 10px 15px;
+}
+
+#linqet {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav #BetterMe {
+    color: #754d65;
+    font-size: 23px;
+    font-weight: 700;
+    padding: 0;
+    margin-left: 10px;
+}
+
+#BetterMe span {
+    color: #c77bd6;
+}
+
+/* HERO */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    padding: 90px 10%;
+    min-height: 520px;
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.welcome {
+    color: #c77bd6;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 43px;
+    line-height: 1.35;
+    color: #754d65;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #c77bd6;
+}
+
+.description {
+    color: #856c7c;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.start-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #d9a5df;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.hero-image {
+    width: 45%;
+}
+
+.hero-image img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+/* KARTELAT */
+
+.features {
+    text-align: center;
+    padding: 75px 8%;
+    background-color: #fcf3fc;
+}
+
+.features h2 {
+    color: #754d65;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: #856c7c;
+    font-size: 14px;
+    margin-bottom: 45px;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.feature-card {
+    background-color: white;
+    width: 30%;
+    padding: 35px 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px rgba(117, 77, 101, 0.08);
+}
+
+.feature-icon {
+    font-size: 38px;
+    color: #c77bd6;
+    margin-bottom: 18px;
+}
+
+.feature-card h3 {
+    color: #754d65;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #856c7c;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* SMALL STEPS */
+
+.motivation {
+    text-align: center;
+    padding: 75px 10%;
+}
+
+.motivation h2 {
+    color: #754d65;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.motivation p {
+    color: #856c7c;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 28px;
+}
+
+.motivation a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #c77bd6;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #754d65;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+    line-height: 2;
+}
+
+/* TELEFON */
+
+@media (max-width: 800px) {
+    body {
+        padding-top: 0;
+    }
+
+    nav {
+        position: static;
+        flex-direction: column;
+    }
+
+    #linqet {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero,
+    .feature-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image,
+    .feature-card {
+        width: 100%;
+    }
+}
