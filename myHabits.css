@@ -1,0 +1,210 @@
+.h-page {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 100px 16px 40px;
+}
+
+.h-title {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.h-title h1 {
+    margin: 0 0 6px;
+    font-size: 32px;
+}
+
+.h-title p {
+    margin: 0;
+    color: #754d65;
+}
+
+.h-card {
+    background-color: #fdeef3;
+    border-radius: 24px;
+    padding: 18px 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px rgba(239, 157, 187, 0.25);
+}
+
+.h-summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #6b1f3a;
+}
+
+#summaryText {
+    color: #c77bd6;
+}
+
+.h-progress {
+    height: 10px;
+    background-color: #f7d3e0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.h-progress-fill {
+    width: 0%;
+    height: 100%;
+    background-color: #e58bb0;
+    border-radius: 10px;
+    transition: width 0.4s;
+}
+
+.h-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+.h-chip {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgba(203, 127, 218, 0.7);
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.h-hint {
+    text-align: center;
+    font-size: 13px;
+    color: #c0577e;
+    margin: 8px 0 16px;
+}
+
+.h-custom {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#showFormBtn,
+#saveCustomBtn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: rgba(203, 127, 218, 0.7);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.h-form {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    margin-top: 12px;
+}
+
+.h-form[hidden] {
+    display: none;
+}
+
+#customName {
+    padding: 10px 12px;
+    border: 1px solid #f2c2d4;
+    border-radius: 6px;
+    font-size: 15px;
+    color: #6b1f3a;
+}
+
+.h-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.h-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background-color: #fdeef3;
+    border-radius: 24px;
+    padding: 14px 18px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 8px rgba(239, 157, 187, 0.25);
+}
+
+.h-name {
+    font-size: 17px;
+    font-weight: bold;
+    color: #6b1f3a;
+}
+
+.h-streak {
+    font-size: 13px;
+    color: #c0577e;
+    margin-top: 2px;
+}
+
+.h-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.h-done {
+    padding: 8px 14px;
+    border: 2px solid rgba(203, 127, 218, 0.7);
+    background-color: white;
+    color: rgba(150, 70, 170, 1);
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.h-done.isDone {
+    background-color: rgba(203, 127, 218, 0.7);
+    color: white;
+}
+
+.h-del {
+    border: none;
+    background: none;
+    font-size: 22px;
+    color: gray;
+    cursor: pointer;
+}
+
+.h-empty {
+    text-align: center;
+}
+
+.h-empty[hidden] {
+    display: none;
+}
+
+.h-empty-icon {
+    font-size: 40px;
+}
+
+.h-empty h3 {
+    margin: 8px 0 6px;
+    color: #6b1f3a;
+}
+
+.h-empty p {
+    margin: 0;
+    color: #c77bd6;
+}
+#habitInput {
+    padding: 10px 12px;
+    border: 1px solid #f2c2d4;
+    border-radius: 6px;
+    font-size: 15px;
+    color: #6b1f3a;
+}
+
+#addBtn {
+    padding: 10px 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: rgba(203, 127, 218, 0.7);
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}

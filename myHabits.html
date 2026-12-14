@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Habits</title>
     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="myHabits.css">
 </head>
 <body>
 
@@ -26,32 +27,32 @@
         </div>
     </nav>
 
-    <main>
-        <section id="habits-section">
+    <main class="h-page">
+        <div class="h-title">
             <h1>My Habits</h1>
             <p>Build better habits, one day at a time.</p>
+        </div>
 
-            <button id="addHabitButton" type="button">+ Add Habit</button>
-
-            <div id="habitForm" hidden>
-                <select id="habitOptions">
-                    <option value="">Choose a habit</option>
-                    <option>Drink water</option>
-                    <option>Read a book</option>
-                    <option>Exercise</option>
-                    <option>Wake up early</option>
-                    <option>Sleep 8 hours</option>
-                    <option>Study</option>
-                    <option>Meditate</option>
-                </select>
-
-                <button id="saveHabitButton" type="button">Add</button>
+        <div class="h-card">
+            <div class="h-summary-row">
+                <strong>Today</strong>
+                <span id="summaryText">0 of 0 completed</span>
             </div>
+            <div class="h-progress">
+                <div class="h-progress-fill" id="progressFill"></div>
+            </div>
+        </div>
 
-            <ul id="habitList"></ul>
-        </section>
+        <div class="h-form">
+            <input type="text" id="habitInput" placeholder="Write a habit">
+            <button id="addBtn" onclick="addHabit()">Add</button>
+        </div>
+
+        <ul id="list" class="h-list"></ul>
+
+        <p id="emptyText" class="h-hint">No habits yet. Add your first one.</p>
     </main>
 
-    <script src="myHabits.js"></script>
+     <script src="myHabits.js"></script>
 </body>
 </html>
