@@ -1,66 +1,153 @@
+
 var habits = JSON.parse(localStorage.getItem("myHabits")) || [];
 
 function save() {
     localStorage.setItem("myHabits", JSON.stringify(habits));
 }
 
+var habitImages = {
+    "Working Out": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600",
+    "Reading": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600",
+    "Studying": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600",
+    "Drinking Water": "https://images.unsplash.com/photo-1523362628745-0c100150b504?w=600",
+    "Meditation": "https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600",
+    "Sleeping Early": "https://images.unsplash.com/photo-1511295742362-92c96b5d6a9e?w=600",
+    "Walking": "https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=600",
+    "Healthy Eating": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600",
+    "Journaling": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600"
+};
+
 function addHabit() {
-    var input = document.getElementById("habitInput");
-    var name = input.value;
+
+    var select = document.getElementById("habitSelect");
+    var name = select.value;
 
     if (name === "") {
+        alert("Please choose a habit!");
         return;
     }
 
-    habits.push({ name: name, done: false });
+    if (name === "Other") {
+        document.getElementById("customForm").hidden = false;
+        return;
+    }
+
+    createHabit(name);
+
+    select.value = "";
+}
+
+function saveCustomHabit() {
+
+    var input = document.getElementById("customName");
+    var name = input.value.trim();
+
+    if (name === "") {
+        alert("Please write a habit!");
+        return;
+    }
+
+    createHabit(name);
+
     input.value = "";
+    document.getElementById("customForm").hidden = true;
+    document.getElementById("habitSelect").value = "";
+}
+
+function createHabit(name) {
+
+    for (var i = 0; i < habits.length; i++) {
+
+        if (habits[i].name.toLowerCase() === name.toLowerCase()) {
+            alert("This habit already exists!");
+            return;
+        }
+    }
+
+    habits.push({
+        name: name,
+        done: false,
+        image: habitImages[name] || "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=600"
+    });
+
     save();
     show();
 }
 
 function toggleDone(i) {
+
     habits[i].done = !habits[i].done;
+
     save();
     show();
 }
 
 function removeHabit(i) {
+
     habits.splice(i, 1);
+
     save();
     show();
 }
 
 function show() {
+
     var html = "";
     var doneCount = 0;
 
     for (var i = 0; i < habits.length; i++) {
-        var buttonText = "Mark done";
+
+        var buttonText = "Mark as Done";
         var buttonClass = "h-done";
+        var status = "Keep going! You can do it.";
+        var boxClass = "habit-box";
+
+        var image = habits[i].image || habitImages[habits[i].name] || "https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=600";
 
         if (habits[i].done) {
-            buttonText = "Done";
+
+            buttonText = "Completed ✓";
             buttonClass = "h-done isDone";
+            status = "Completed today ✓";
+            boxClass = "habit-box completed";
+
             doneCount++;
         }
 
-        html += '<li class="h-item">';
-        html += '<span class="h-name">' + habits[i].name + '</span>';
-        html += '<span class="h-actions">';
+        html += '<div class="' + boxClass + '">';
+
+        html += '<img src="' + image + '" class="habit-image" alt="' + habits[i].name + '">';
+
+        html += '<div class="habit-content">';
+
+        html += '<h3>' + habits[i].name + '</h3>';
+
+        html += '<p class="habit-status">' + status + '</p>';
+
+        html += '<div class="habit-actions">';
+
         html += '<button class="' + buttonClass + '" onclick="toggleDone(' + i + ')">' + buttonText + '</button>';
+
         html += '<button class="h-del" onclick="removeHabit(' + i + ')">×</button>';
-        html += '</span>';
-        html += '</li>';
+
+        html += '</div>';
+
+        html += '</div>';
+
+        html += '</div>';
     }
 
-    document.getElementById("list").innerHTML = html;
+    document.getElementById("habitContainer").innerHTML = html;
 
-    document.getElementById("summaryText").textContent = doneCount + " of " + habits.length + " completed";
+    document.getElementById("summaryText").textContent =
+        doneCount + " of " + habits.length + " completed";
 
     var percent = 0;
+
     if (habits.length > 0) {
         percent = (doneCount / habits.length) * 100;
     }
+
     document.getElementById("progressFill").style.width = percent + "%";
 
     if (habits.length === 0) {
@@ -68,6 +155,8 @@ function show() {
     } else {
         document.getElementById("emptyText").style.display = "none";
     }
+
+    save();
 }
 
 show();
