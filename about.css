@@ -1,0 +1,92 @@
+.about {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 100px 16px 40px;
+}
+
+.about-intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.about-intro h1 {
+    margin: 0 0 12px;
+    font-size: 32px;
+}
+
+.about-intro p {
+    max-width: 480px;
+    margin: 0 auto;
+    line-height: 1.7;
+    color: #754d65;
+}
+
+.about-cards {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.about-card {
+    background-color: #fdeef3;
+    border-radius: 24px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(239, 157, 187, 0.25);
+}
+
+.about-cards .about-card {
+    flex: 1;
+    text-align: center;
+    padding: 18px 8px;
+}
+
+.about-icon {
+    font-size: 34px;
+}
+
+.about-card h3 {
+    margin: 8px 0 6px;
+    font-size: 20px;
+    color: #6b1f3a;
+}
+
+.about-card p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #c77bd6;
+}
+
+.about-why {
+    margin-bottom: 16px;
+}
+
+.about-why h3 {
+    margin-top: 0;
+}
+
+.about-why p {
+    color: #754d65;
+    line-height: 1.7;
+}
+
+.about-cta {
+    text-align: center;
+    margin-top: 24px;
+}
+
+#getStarted {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: rgba(203, 127, 218, 0.7);
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+@media (max-width: 560px) {
+    .about-cards {
+        flex-direction: column;
+    }
+}
