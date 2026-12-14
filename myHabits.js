@@ -1,25 +1,47 @@
-var habits = JSON.parse(localStorage.getItem("myHabits")) || [];
+function dateKey(d) {
+    return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+
+var today = dateKey(new Date());
+var habits = JSON.parse(localStorage.getItem("habits"));
+
+if (!habits) {
+    var old = JSON.parse(localStorage.getItem("myHabits")) || [];
+    habits = old.map(function (h) {
+        var done = {};
+        if (h.done) done[today] = true;
+        return { name: h.name, created: today, done: done };
+    });
+}
 
 function save() {
-    localStorage.setItem("myHabits", JSON.stringify(habits));
+    localStorage.setItem("habits", JSON.stringify(habits));
 }
 
 function addHabit() {
     var input = document.getElementById("habitInput");
-    var name = input.value;
+    var name = input.value.trim();
 
     if (name === "") {
         return;
     }
 
-    habits.push({ name: name, done: false });
+    today = dateKey(new Date());
+    habits.push({ name: name, created: today, done: {} });
     input.value = "";
     save();
     show();
 }
 
 function toggleDone(i) {
-    habits[i].done = !habits[i].done;
+    today = dateKey(new Date());
+    if (!habits[i].done) habits[i].done = {};
+
+    if (habits[i].done[today]) {
+        delete habits[i].done[today];
+    } else {
+        habits[i].done[today] = true;
+    }
     save();
     show();
 }
@@ -33,12 +55,13 @@ function removeHabit(i) {
 function show() {
     var html = "";
     var doneCount = 0;
+    today = dateKey(new Date());
 
     for (var i = 0; i < habits.length; i++) {
         var buttonText = "Mark done";
         var buttonClass = "h-done";
 
-        if (habits[i].done) {
+        if (habits[i].done && habits[i].done[today]) {
             buttonText = "Done";
             buttonClass = "h-done isDone";
             doneCount++;
@@ -54,20 +77,12 @@ function show() {
     }
 
     document.getElementById("list").innerHTML = html;
-
     document.getElementById("summaryText").textContent = doneCount + " of " + habits.length + " completed";
 
-    var percent = 0;
-    if (habits.length > 0) {
-        percent = (doneCount / habits.length) * 100;
-    }
+    var percent = habits.length > 0 ? (doneCount / habits.length) * 100 : 0;
     document.getElementById("progressFill").style.width = percent + "%";
-
-    if (habits.length === 0) {
-        document.getElementById("emptyText").style.display = "block";
-    } else {
-        document.getElementById("emptyText").style.display = "none";
-    }
+    document.getElementById("emptyText").style.display = habits.length === 0 ? "block" : "none";
 }
 
+save();
 show();
