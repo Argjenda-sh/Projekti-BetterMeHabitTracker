@@ -1,65 +1,9 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: 'Poppins', sans-serif;
-    background-color: #fffaff;
-    color: #70485f;
-    padding-top: 60px;
-}
-
-/* MENYJA */
-
-nav {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px 40px;
-    background-color: rgba(203, 127, 218, 0.5);
-    font-family: "Times New Roman", serif;
-    z-index: 100;
-}
-
-nav a {
-    text-decoration: none;
-    font-size: 18px;
-    color: white;
-    padding: 10px 15px;
-}
-
-#linqet {
-    display: flex;
-    align-items: center;
-    gap: 25px;
-}
-
-nav #BetterMe {
-    color: #754d65;
-    font-size: 23px;
-    font-weight: 700;
-    padding: 0;
-    margin-left: 10px;
-}
-
-#BetterMe span {
-    color: #c77bd6;
-}
-
-/* HERO */
-
 .hero {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 50px;
-    padding: 90px 10%;
+    padding: 110px 10% 90px;
     min-height: 520px;
 }
 
@@ -72,14 +16,14 @@ nav #BetterMe {
     font-size: 13px;
     font-weight: 600;
     letter-spacing: 2px;
-    margin-bottom: 18px;
+    margin: 0 0 18px;
 }
 
 .hero h1 {
     font-size: 43px;
     line-height: 1.35;
     color: #754d65;
-    margin-bottom: 20px;
+    margin: 0 0 20px;
 }
 
 .hero h1 span {
@@ -90,7 +34,7 @@ nav #BetterMe {
     color: #856c7c;
     font-size: 15px;
     line-height: 1.9;
-    margin-bottom: 30px;
+    margin: 0 0 30px;
 }
 
 .start-btn {
@@ -115,8 +59,6 @@ nav #BetterMe {
     border-radius: 20px;
 }
 
-/* KARTELAT */
-
 .features {
     text-align: center;
     padding: 75px 8%;
@@ -126,13 +68,13 @@ nav #BetterMe {
 .features h2 {
     color: #754d65;
     font-size: 30px;
-    margin-bottom: 12px;
+    margin: 0 0 12px;
 }
 
 .section-description {
     color: #856c7c;
     font-size: 14px;
-    margin-bottom: 45px;
+    margin: 0 0 45px;
 }
 
 .feature-container {
@@ -158,16 +100,15 @@ nav #BetterMe {
 .feature-card h3 {
     color: #754d65;
     font-size: 18px;
-    margin-bottom: 12px;
+    margin: 0 0 12px;
 }
 
 .feature-card p {
     color: #856c7c;
     font-size: 13px;
     line-height: 1.8;
+    margin: 0;
 }
-
-/* SMALL STEPS */
 
 .motivation {
     text-align: center;
@@ -177,14 +118,14 @@ nav #BetterMe {
 .motivation h2 {
     color: #754d65;
     font-size: 28px;
-    margin-bottom: 18px;
+    margin: 0 0 18px;
 }
 
 .motivation p {
     color: #856c7c;
     font-size: 14px;
     line-height: 1.9;
-    margin-bottom: 28px;
+    margin: 0 0 28px;
 }
 
 .motivation a {
@@ -197,8 +138,6 @@ nav #BetterMe {
     font-size: 14px;
 }
 
-/* FOOTER */
-
 footer {
     background-color: #754d65;
     color: white;
@@ -206,23 +145,12 @@ footer {
     padding: 25px;
     font-size: 13px;
     line-height: 2;
+    margin: 0;
 }
 
-/* TELEFON */
-
 @media (max-width: 800px) {
-    body {
-        padding-top: 0;
-    }
-
-    nav {
-        position: static;
-        flex-direction: column;
-    }
-
-    #linqet {
-        flex-wrap: wrap;
-        justify-content: center;
+    .hero {
+        padding-top: 100px;
     }
 
     .hero,
